@@ -26,9 +26,7 @@ export default function About() {
             <span className="text-yellow-300"> who I am</span>
           </h2>
           <p className="mx-auto max-w-2xl text-sm text-slate-300 md:text-base">
-            Informatics student who loves turning ideas into beautiful, responsive
-            interfaces. I enjoy blending clean code with thoughtful design to
-            create experiences that feel intuitive and delightful.
+            A Quality Assurance enthusiast passionate about ensuring software quality, reliability, and seamless user experiences. Experienced in manual testing, validating application functionality, identifying defects, and collaborating with development teams to deliver reliable, user-friendly software.
           </p>
         </motion.div>
 
@@ -66,12 +64,12 @@ export default function About() {
                   className="absolute -bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-3 rounded-2xl bg-slate-900/90 px-4 py-2 text-xs text-slate-100 shadow-lg shadow-black/40 backdrop-blur"
                 >
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-yellow-400/90 text-slate-900 font-semibold text-sm">
-                    2+
+                    3.64
                   </span>
                   <span className="leading-tight">
-                    Completed
+                    Informatics
                     <br />
-                    Front-end projects
+                    Graduate
                   </span>
                 </motion.div>
               </motion.div>
@@ -81,9 +79,8 @@ export default function About() {
                   <p className="text-[0.7rem] uppercase tracking-[0.18em] text-slate-50">
                     Focus Area
                   </p>
-                  <p className="font-semibold text-white">Front-end Development</p>
                   <p className="font-semibold text-white">Quality Assurance</p>
-                  <p className="font-semibold text-white">Business Analyst</p>
+                  <p className="font-semibold text-white">Front-end Development</p>
                 </div>
                 <div className="rounded-2xl border border-white/5 bg-slate-900/40 px-4 py-3">
                   <p className="text-[0.7rem] uppercase tracking-[0.18em] text-slate-400">
@@ -96,22 +93,29 @@ export default function About() {
 
             <div className="flex flex-col justify-center gap-6 text-slate-50">
               <div className="space-y-3">
+                
                 <h3 className="text-2xl md:text-3xl font-bold tracking-tight">
-                  Building experiences, not just interfaces.
+                  Ensuring quality, one test at a time.
                 </h3>
                 <p className="text-sm leading-relaxed text-slate-200/90 md:text-base">
-                  I enjoy working with modern tools like Laravel, React, Bootstrap, and 
-                  Tailwind CSS to build responsive, reusable, and user-friendly applications. 
-                  I focus on translating business requirements into practical digital solutions 
-                  that deliver real value. For me, a good product is not only visually appealing, 
-                  but also accessible, efficient, aligned with business goals, and thoroughly tested. 
-                  I apply Quality Assurance principles by validating features through structured testing 
-                  to ensure reliability and optimal user experience.
+                  I am passionate about ensuring software quality, reliability, and
+                  seamless user experiences. I focus on validating application
+                  functionality through structured manual testing, including
+                  functional testing, regression testing, and UI testing. I enjoy
+                  analyzing requirements, designing test cases, identifying defects,
+                  and documenting test results to ensure applications meet business
+                  requirements and user expectations.
                 </p>
 
-                <p className="text-sm leading-relaxed text-slate-200/80 md:text-base">
-                  Outside of coding, I explore UI/UX concepts, design patterns, and user workflows. I am interested in software quality and automation testing, where systematic validation improves system stability and development efficiency. I am especially drawn to the intersection of technology and business, where thoughtful analysis and quality practices create reliable and impactful user experiences.
-                </p>
+                {/* <p className="text-sm leading-relaxed text-slate-200/80 md:text-base">
+                  Beyond Quality Assurance, I have a background in software development
+                  using Laravel, React, Bootstrap, and Tailwind CSS, which helps me
+                  understand application architecture, business processes, and
+                  development workflows. I am continuously exploring software testing
+                  practices, automation testing, and quality improvement to help
+                  deliver reliable, efficient, and user-friendly digital solutions.
+                </p> */}
+
               </div>
 
               <div className="grid gap-4 md:grid-cols-2">
@@ -120,19 +124,21 @@ export default function About() {
                     What I love working with
                   </p>
                   <ul className="space-y-1 text-sm text-slate-200/90">
-                    <li>• Component based front-end architecture</li>
-                    <li>• Business requirement analysis & workflow mapping</li>
-                    <li>• Functional validation & Quality Assurance practices</li>
+                    <li>• Manual Software Testing & TC Design</li>
+                    <li>• Functional, Regression & UI Testing</li>
+                    <li>• Bug Identification & Defect Reporting</li>
+                    <li>• Requirements Validation & Workflow Analysis</li>
                   </ul>
                 </div>
+
                 <div className="space-y-2 rounded-2xl border border-white/5 bg-slate-900/50 p-4">
                   <p className="text-[0.7rem] uppercase tracking-[0.19em] text-yellow-300">
                     Currently focusing on
                   </p>
                   <ul className="space-y-1 text-sm text-slate-200/90">
-                    <li>• React ecosystem & best practices</li>
-                    <li>• Responsive design for all devices</li>
-                    <li>• UX that feels simple & intuitive</li>
+                    <li>• Software Quality & Test Optimization</li>
+                    <li>• Defect Tracking & Regression Validation</li>
+                    <li>• Continuous Quality Improvement</li>
                   </ul>
                 </div>
               </div>

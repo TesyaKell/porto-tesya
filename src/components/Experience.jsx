@@ -1,34 +1,49 @@
+
 import { motion } from "framer-motion";
+import {
+  BriefcaseBusiness,
+  GraduationCap,
+  MapPin,
+  CalendarDays,
+  Building2,
+  Users,
+  CheckCircle2,
+  Sparkles,
+  ArrowUpRight,
+  ClipboardList,
+  Award,
+} from "lucide-react";
+
+// ==========================================
+// WORK EXPERIENCE DATA
+// ==========================================
 
 const experiences = [
   {
     title: "IT System Support Plantation",
     company: "Internship at Great Giant Foods (GGF)",
     image: "/ggf.png",
-    period: "September 2025 – Maret 2026",
+    period: "September 2025 – March 2026",
     location: "Lampung, Indonesia",
     highlight:
       "Bridging communication between business needs and technical implementation.",
     badge: "Past Role",
-    badgeColor:
-      "bg-sky-100 text-sky-800 border border-sky-200 shadow-sm shadow-sky-100/80",
     points: [
       "Collaborate with business and technical teams to analyze requirements and design effective system solutions.",
       "Implement and maintain full-stack features, including frontend interfaces, backend services, API integrations, and database operations.",
       "Conduct testing, troubleshooting, and user experience enhancements to ensure stable and user-friendly internal applications.",
-    ]
+    ],
   },
   {
-    title: "Lecturer Assistant for Object Oriented Programming Batch 2024/2025",
+    title:
+      "Lecturer Assistant for Object Oriented Programming Batch 2024/2025",
     company: "Lecturer Assistant",
     image: "/uajy.png",
     period: "February 2025 – July 2025",
     location: "Yogyakarta, Indonesia",
     highlight:
-       "Mentoring students in object-oriented programming while strengthening their technical understanding through structured learning support.",
+      "Mentoring students in object-oriented programming while strengthening their technical understanding through structured learning support.",
     badge: "Past Role",
-    badgeColor:
-      "bg-sky-100 text-sky-800 border border-sky-200 shadow-sm shadow-sky-100/80",
     points: [
       "Instructed and mentored 300+ students in OOP principles.",
       "Created comprehensive learning modules to enhance student understanding.",
@@ -43,13 +58,11 @@ const experiences = [
     highlight:
       "Supporting children's learning through adaptive teaching methods while strengthening communication and engagement skills.",
     badge: "Past Role",
-    badgeColor:
-      "bg-sky-100 text-sky-800 border border-sky-200 shadow-sm shadow-sky-100/80",
     points: [
       "Taught and guided 10+ kindergarten to elementary school students, adapting learning approaches based on individual needs and learning styles.",
       "Assisted students in understanding school materials and completing assignments across English and general subjects, improving comprehension and confidence.",
-      "Developed strong communication and engagement skills by creating interactive learning methods to maintain children's focus and interest."
-    ]
+      "Developed strong communication and engagement skills by creating interactive learning methods to maintain children's focus and interest.",
+    ],
   },
   {
     title: "English Tutor",
@@ -58,17 +71,19 @@ const experiences = [
     period: "November 2023 – January 2024",
     location: "Yogyakarta, Indonesia",
     highlight:
-  "Teaching English through structured and adaptive learning approaches while strengthening communication and mentoring skills.",
+      "Teaching English through structured and adaptive learning approaches while strengthening communication and mentoring skills.",
     badge: "Past Role",
-    badgeColor:
-      "bg-sky-100 text-sky-800 border border-sky-200 shadow-sm shadow-sky-100/80",
     points: [
       "Taught English to 30+ students from elementary to high school levels, adapting teaching methods to different ages and learning abilities.",
       "Delivered structured lessons in grammar, pronunciation, and vocabulary to strengthen students’ language comprehension and communication skills.",
-      "Developed strong mentoring and engagement skills by understanding students’ learning challenges and creating interactive learning environments."
-    ]
+      "Developed strong mentoring and engagement skills by understanding students’ learning challenges and creating interactive learning environments.",
+    ],
   },
 ];
+
+// ==========================================
+// ORGANIZATIONAL EXPERIENCE DATA
+// ==========================================
 
 const organizationalExperiences = [
   {
@@ -76,13 +91,10 @@ const organizationalExperiences = [
     organization: "Senat Mahasiswa FTI UAJY",
     period: "October 2023 – October 2024",
     location: "Yogyakarta, Indonesia",
-    focus: "Supporting organizational workflows through coordination, structured documentation, and effective communication among members.",
+    focus:
+      "Supporting organizational workflows through coordination, structured documentation, and effective communication among members.",
     tag: "Organizational",
-    colors: {
-      from: "from-violet-500/80",
-      to: "to-sky-400/80",
-      badge: "bg-violet-100 text-violet-800 border border-violet-200",
-    },
+    color: "violet",
     points: [
       "Manage and organize 50+ members in the organization.",
       "Create letters for each organizational activity and a statement of student organization activity.",
@@ -92,317 +104,537 @@ const organizationalExperiences = [
   {
     title: "Coordinator of Secretariat and Ticketing",
     organization: "Sparkfest 12",
-    period: "January 2024 - June 2024",
+    period: "January 2024 – June 2024",
     location: "Yogyakarta, Indonesia",
-    focus: "Event administration, stakeholder coordination, and reporting.",
+    focus:
+      "Event administration, stakeholder coordination, and reporting.",
     tag: "Committee",
-    colors: {
-      from: "from-amber-400/90",
-      to: "to-pink-500/90",
-      badge: "bg-amber-100 text-amber-800 border border-amber-200",
-    },
+    color: "amber",
     points: [
       "Collaborated with external vendors to manage online concert ticket sales partnerships.",
       "Prepared and presented ticket sales performance reports to stakeholders for decision-making.",
       "Coordinated with the finance team to monitor ticket revenue and operational expenses.",
-    ]
-  },
-  {
-    title: "Secretariat Member Webinar \"Financial Planning dan Potensi Pasar Modal Indonesia\"",
-    organization: "Senat Mahasiswa FTI UAJY",
-    period: "January 2024 - March 2024",
-    location: "Yogyakarta, Indonesia",
-    focus: "Hands-on experience managing timelines, communication, and execution for events.",
-    tag: "Committee",
-    colors: {
-      from: "from-amber-400/90",
-      to: "to-pink-500/90",
-      badge: "bg-amber-100 text-amber-800 border border-amber-200",
-    },
-    points: [
-      "Responding to participant inquiries about the event via whatsapp.",
-      "Designing and distributing certificates to participants who meet the requirements.",
-      "Responding to participant inquiries about the event via whatsapp.",
     ],
   },
   {
-    title: "Steering Committee - Social Service",
+    title:
+      'Secretariat Member Webinar "Financial Planning dan Potensi Pasar Modal Indonesia"',
     organization: "Senat Mahasiswa FTI UAJY",
-    period: "August 2023 - November 2023",
+    period: "January 2024 – March 2024",
     location: "Yogyakarta, Indonesia",
-    focus: "Leadership, Coordination, and Community Engagement",
+    focus:
+      "Hands-on experience managing timelines, communication, and execution for events.",
     tag: "Committee",
-    colors: {
-      from: "from-amber-400/90",
-      to: "to-pink-500/90",
-      badge: "bg-amber-100 text-amber-800 border border-amber-200",
-    },
+    color: "amber",
+    points: [
+      "Responded to participant inquiries about the event via WhatsApp.",
+      "Designed and distributed certificates to participants who met the requirements.",
+      "Supported event administration and participant communication.",
+    ],
+  },
+  {
+    title: "Steering Committee – Social Service",
+    organization: "Senat Mahasiswa FTI UAJY",
+    period: "August 2023 – November 2023",
+    location: "Yogyakarta, Indonesia",
+    focus:
+      "Leadership, coordination, and community engagement.",
+    tag: "Committee",
+    color: "amber",
     points: [
       "Identified community and orphanage needs to plan targeted social assistance programs.",
       "Oversaw the end-to-end execution of activities, from preparation to evaluation.",
       "Coordinated with the organizing committee to ensure smooth implementation and timely completion of the program.",
-    ]
+    ],
   },
   {
-    title: "Members of Social Divisions of Society",
+    title: "Member of Social Divisions of Society",
     organization: "Senat Mahasiswa FTI UAJY",
-    period: "October 2022 - October 2023",
+    period: "October 2022 – October 2023",
     location: "Yogyakarta, Indonesia",
-    focus: "Leadership, Event/Project Coordination, and Stakeholder Communication",
+    focus:
+      "Leadership, event coordination, and stakeholder communication.",
     tag: "Organizational",
-    colors: {
-      from: "from-violet-500/80",
-      to: "to-sky-400/80",
-      badge: "bg-violet-100 text-violet-800 border border-violet-200",
-    },
+    color: "violet",
     points: [
       "Led and coordinated social service programs as Secretary, managing 50+ committee members to ensure smooth planning and execution.",
-      "Coordinated event operations for the 'Green Action' program, supervising 30+ committees and volunteers to deliver successful activities.",
-      "Facilitated student discussions as a Moderator at the 'Forum Lesehan', effectively communicating and channeling student aspirations to faculty stakeholders.",
-    ]
-
+      "Coordinated event operations for the Green Action program, supervising 30+ committees and volunteers.",
+      "Facilitated student discussions as a Moderator at the Forum Lesehan, communicating student aspirations to faculty stakeholders.",
+    ],
   },
   {
-    title: "Event Coordinator - Green Action #11",
+    title: "Event Coordinator – Green Action #11",
     organization: "Senat Mahasiswa FTI UAJY",
-    period: "January 2023 - April 2023",
+    period: "January 2023 – April 2023",
     location: "Yogyakarta, Indonesia",
-    focus: "Event Operations Coordination and Cross-Team Collaboration.",
+    focus:
+      "Event operations coordination and cross-team collaboration.",
     tag: "Committee",
-    colors: {
-      from: "from-amber-400/90",
-      to: "to-pink-500/90",
-      badge: "bg-amber-100 text-amber-800 border border-amber-200",
-    },
+    color: "amber",
     points: [
-      "Coordinated end-to-end event operations, including scheduling, logistics, and equipment preparation to ensure smooth execution.",
-      "Collaborated with cross-functional teams to manage event requirements and maintain effective communication throughout the process.",
-      "Managed event budgets and resolved operational issues during preparation and execution to keep activities aligned with plans and constraints.",
-    ]
+      "Coordinated end-to-end event operations, including scheduling, logistics, and equipment preparation.",
+      "Collaborated with cross-functional teams to manage event requirements and maintain effective communication.",
+      "Managed event budgets and resolved operational issues during preparation and execution.",
+    ],
   },
   {
-    title: "Secretary - Social Service Event",
+    title: "Secretary – Social Service Event",
     organization: "Senat Mahasiswa FTI UAJY",
-    period: "November 2022 - December 2022",
+    period: "November 2022 – December 2022",
     location: "Yogyakarta, Indonesia",
-    focus: "Administrative Coordination, Proposal Development, and Budget Planning.",
+    focus:
+      "Administrative coordination, proposal development, and budget planning.",
     tag: "Committee",
-    colors: {
-      from: "from-amber-400/90",
-      to: "to-pink-500/90",
-      badge: "bg-amber-100 text-amber-800 border border-amber-200",
-    },
+    color: "amber",
     points: [
       "Developed financial proposals for budget planning and fundraising.",
-      "Composed event proposals detailing the activity plan and objectives",
-      "Developed financial proposals for budget planning and fundraising.",
+      "Composed event proposals detailing the activity plan and objectives.",
+      "Supported administrative documentation and event preparation.",
     ],
   },
 ];
+
+// ==========================================
+// ANIMATION SETTINGS
+// ==========================================
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 25 },
+  visible: { opacity: 1, y: 0 },
+};
+
+const stagger = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.12,
+    },
+  },
+};
+
+// ==========================================
+// EXPERIENCE COMPONENT
+// ==========================================
+
 export default function Experience() {
   return (
     <section
       id="experience"
-      className="relative overflow-hidden bg-slate-950 py-24 px-6"
+      className="relative overflow-hidden bg-[#080d19] px-6 py-24 text-white"
     >
-      <div className="pointer-events-none absolute inset-x-0 -top-24 -z-10 mx-auto h-72 max-w-3xl rounded-full bg-primary/18 blur-3xl" />
-      <div className="pointer-events-none absolute -left-28 bottom-0 -z-10 h-72 w-72 rounded-full bg-yellow-400/18 blur-3xl" />
-      <div className="pointer-events-none absolute -right-32 top-10 -z-10 h-72 w-72 rounded-full bg-indigo-700/40 blur-3xl" />
+      {/* Background Glow */}
+      <div className="pointer-events-none absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-yellow-400/[0.08] blur-[130px]" />
 
-      <div className="mx-auto max-w-6xl px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.35 }}
-          transition={{ duration: 0.6 }}
-          className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between"
-        >
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.26em] text-yellow-400">
-              Work Experience
-            </p>
-            <h2 className="mt-2 text-3xl font-semibold tracking-tight text-white md:text-[2.2rem]">
-              Where I&apos;ve been growing
-            </h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/80">
-              A mix of professional and project-based experience, combining
-              technical skills with communication and problem-solving in real
-              environments.
-            </p>
-          </div>
+      <div className="pointer-events-none absolute -left-40 top-1/3 h-96 w-96 rounded-full bg-blue-500/[0.08] blur-[130px]" />
 
-          <div className="flex flex-col items-start gap-2 text-xs text-slate-500 md:items-end">
-            {/* <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-4 py-1 text-[11px] font-medium text-emerald-700 shadow-sm shadow-emerald-100">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-              Currently working in IT System Support
-            </span> */}
-            <p className="text-[11px] md:text-right text-slate-300">
-              Comfortable collaborating with both technical and non-technical teams.
-            </p>
-          </div>
-        </motion.div>
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-indigo-500/[0.10] blur-[130px]" />
 
-        <div className="relative grid gap-6 md:grid-cols-[0.2fr_1.8fr]">
-          <div className="relative">
-            <div className="absolute left-2 top-0 h-full w-[2px] rounded-full bg-gradient-to-b from-primary via-sky-400 to-emerald-400" />
-          </div>
+      <div className="relative mx-auto max-w-7xl">
 
-          <div className="space-y-5">
-            {experiences.map((exp, index) => (
-              <motion.div
-                key={exp.title}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.25 }}
-                transition={{ duration: 0.55, delay: index * 0.07 }}
-                className="group relative flex flex-col gap-5 rounded-2xl border border-slate-200/70 bg-white backdrop-blur-sm p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/10"
-              >
-                <div className="pointer-events-none absolute -left-[32px] top-7 flex h-6 w-6 items-center justify-center rounded-full border border-slate-200 bg-white shadow-sm">
-                  <span
-                    className={`h-2.5 w-2.5 rounded-full ${
-                      index === 0 ? "bg-primary" : "bg-sky-400"
-                    }`}
-                  />
-                </div>
-
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex items-start gap-4">
-                    <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white shadow-sm">
-                      <img
-                        src={exp.image}
-                        alt={exp.company}
-                        className="h-12 w-12 object-contain"
-                      />
-                    </div>
-                    <div>
-
-                      <h3 className="text-base font-semibold text-slate-900">
-                        {exp.title}
-                      </h3>
-
-                      <p className="mt-0.5 text-xs font-medium text-slate-500">
-                        {exp.company}
-                      </p>
-
-                      <p className="mt-1 text-xs text-slate-400">
-                        {exp.period}
-                      </p>
-                      <p className="text-xs text-slate-400">{exp.location}</p>
-                    </div>
-                  </div>
-
-                  <span
-                    className={`inline-flex items-center rounded-full px-3 py-1 text-[11px] font-medium ${exp.badgeColor}`}
-                  >
-                    {exp.badge}
-                  </span>
-                </div>
-
-                <div className="mt-2 grid gap-3 text-sm text-slate-700 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1.6fr)] md:gap-4">
-                  <p className="rounded-xl border border-slate-100 bg-blue-50 px-4 py-3 text-[13px] leading-relaxed text-slate-700">
-                    {exp.highlight}
-                  </p>
-                  <div>
-                    <p className="text-[11px] uppercase tracking-[0.18em] text-slate-400">
-                      Key Contributions
-                    </p>
-                    <ul className="mt-2 space-y-1.5 text-[13px] leading-relaxed">
-                      {exp.points.map((point) => (
-                        <li key={point} className="flex gap-2">
-                          <span className="mt-1 h-1 w-1 flex-shrink-0 rounded-full bg-primary/70" />
-                          <span>{point}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
+        {/* ================================= */}
+        {/* SECTION HEADER */}
+        {/* ================================= */}
 
         <motion.div
-          initial={{ opacity: 0, y: 26 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.65 }}
-          className="mt-14 rounded-2xl border border-slate-200/70 bg-white/20 p-6 shadow-sm shadow-slate-100"
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="mb-16"
         >
-          <div className="mb-6 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-yellow-400/20 bg-yellow-400/[0.06] px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-yellow-400">
+            <BriefcaseBusiness size={14} />
+            My Journey
+          </div>
+
+          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.26em] text-yellow-400">
-                Organizational Experience
-              </p>
-              <h3 className="mt-2 text-xl font-semibold tracking-tight text-white md:text-[1.45rem]">
-                Organizational roles that shape my soft skills
-              </h3>
-              <p className="mt-2 max-w-xl text-xs sm:text-sm leading-relaxed text-white/80">
-                Experiences in organizations and committees that help me build
-                communication, teamwork, and coordination skills while working
-                with different people.
+              <h2 className="text-4xl font-bold tracking-tight text-white md:text-5xl">
+                Experience &
+                <span className="text-yellow-400"> Activities.</span>
+              </h2>
+
+              <p className="mt-5 max-w-2xl text-sm leading-7 text-slate-400 md:text-base">
+                My professional journey, academic contributions, and
+                organizational experiences that have shaped my
+                technical expertise, leadership, and interpersonal skills.
               </p>
             </div>
 
-            <span className="inline-flex items-center rounded-full bg-sky-50 px-4 py-1 text-[11px] font-medium text-sky-700 shadow-sm shadow-sky-100">
-              <span className="mr-1 block h-1.5 w-1.5 rounded-full bg-sky-500" />
-              Actively involved in campus & community activities
-            </span>
-          </div>
+            <div className="flex flex-wrap gap-3">
+              <div className="rounded-xl border border-white/[0.08] bg-white/[0.03] px-5 py-4">
+                <p className="text-2xl font-bold text-yellow-400">
+                  {experiences.length}+
+                </p>
+                <p className="mt-1 text-[11px] text-slate-400">
+                  Work Experiences
+                </p>
+              </div>
 
-          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {organizationalExperiences.map((org) => (
-              <motion.div
-                key={org.title}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.25 }}
-                transition={{ duration: 0.55 }}
-                className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/70 bg-white/95 shadow-sm transition duration-300 hover:-translate-y-1.5 hover:border-sky-400/60 hover:shadow-lg hover:shadow-sky-200/60"
-              >
-                <div
-                  className={`h-1 w-full bg-gradient-to-r ${org.colors.from} ${org.colors.to}`}
-                />
-
-                <div className="flex flex-1 flex-col gap-4 p-5">
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <h4 className="text-sm font-semibold leading-snug text-slate-900">
-                        {org.title}
-                      </h4>
-                      <p className="mt-0.5 text-xs font-medium text-slate-500">
-                        {org.organization}
-                      </p>
-                      <p className="mt-1 text-[11px] text-slate-400">
-                        {org.period}
-                      </p>
-                      <p className="text-[11px] text-slate-400">
-                        {org.location}
-                      </p>
-                    </div>
-                    <span
-                      className={`inline-flex items-center rounded-full px-3 py-1 text-[11px] font-medium ${org.colors.badge}`}
-                    >
-                      {org.tag}
-                    </span>
-                  </div>
-
-                  <p className="rounded-xl border border-slate-100 bg-slate-50/80 px-3 py-2 text-[12px] leading-relaxed text-slate-700">
-                    {org.focus}
-                  </p>
-
-                  <ul className="mt-1 space-y-1.5 text-[12px] leading-relaxed text-slate-700">
-                    {org.points.map((point) => (
-                      <li key={point} className="flex gap-2">
-                        <span className="mt-1 h-1 w-1 flex-shrink-0 rounded-full bg-sky-500" />
-                        <span>{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </motion.div>
-            ))}
+              <div className="rounded-xl border border-white/[0.08] bg-white/[0.03] px-5 py-4">
+                <p className="text-2xl font-bold text-yellow-400">
+                  {organizationalExperiences.length}+
+                </p>
+                <p className="mt-1 text-[11px] text-slate-400">
+                  Organizational Roles
+                </p>
+              </div>
+            </div>
           </div>
         </motion.div>
+
+        {/* ================================= */}
+        {/* PROFESSIONAL EXPERIENCE */}
+        {/* ================================= */}
+
+        <div className="mb-20">
+
+          <div className="mb-9 flex items-center gap-3">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-yellow-400/20 bg-yellow-400/10 text-yellow-400">
+              <BriefcaseBusiness size={20} />
+            </div>
+
+            <div>
+              <h3 className="text-xl font-bold text-white">
+                Professional Experience
+              </h3>
+              <p className="mt-1 text-xs text-slate-500">
+                Professional, academic, and teaching experiences
+              </p>
+            </div>
+          </div>
+
+          {/* Timeline */}
+          <div className="relative">
+
+            {/* Timeline Line */}
+            <div className="absolute bottom-8 left-[19px] top-8 hidden w-px bg-gradient-to-b from-yellow-400 via-blue-400/60 to-transparent sm:block" />
+
+            <motion.div
+              variants={stagger}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.08 }}
+              className="space-y-7"
+            >
+              {experiences.map((exp, index) => (
+                <motion.article
+                  key={exp.title}
+                  variants={fadeUp}
+                  transition={{ duration: 0.55 }}
+                  className="relative sm:pl-14"
+                >
+                  {/* Timeline Marker */}
+                  <div className="absolute left-[10px] top-8 z-10 hidden h-5 w-5 items-center justify-center rounded-full border-2 border-yellow-400 bg-[#080d19] sm:flex">
+                    <span className="h-1.5 w-1.5 rounded-full bg-yellow-400" />
+                  </div>
+
+                  <div className="group relative overflow-hidden rounded-2xl border border-white/[0.08] bg-[#111a2b]/80 p-5 shadow-xl shadow-black/10 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1 hover:border-yellow-400/30 hover:shadow-yellow-400/[0.04] md:p-7">
+
+                    {/* Card Glow */}
+                    <div className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full bg-yellow-400/[0.035] blur-3xl transition-all duration-500 group-hover:bg-yellow-400/[0.08]" />
+
+                    {/* Card Header */}
+                    <div className="relative flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
+
+                      <div className="flex items-start gap-4">
+                        {/* Company Logo */}
+                        <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white p-2 shadow-lg">
+                          <img
+                            src={exp.image}
+                            alt={exp.company}
+                            className="h-full w-full object-contain"
+                            loading="lazy"
+                          />
+                        </div>
+
+                        <div className="min-w-0">
+                          <h4 className="text-base font-bold leading-snug text-white transition-colors group-hover:text-yellow-400 md:text-lg">
+                            {exp.title}
+                          </h4>
+
+                          <p className="mt-1 text-sm font-medium text-yellow-400/90">
+                            {exp.company}
+                          </p>
+
+                          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs text-slate-500">
+                            <span className="flex items-center gap-1.5">
+                              <CalendarDays size={13} />
+                              {exp.period}
+                            </span>
+
+                            <span className="flex items-center gap-1.5">
+                              <MapPin size={13} />
+                              {exp.location}
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <span className="w-fit shrink-0 rounded-full border border-sky-400/20 bg-sky-400/[0.08] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-sky-300">
+                        {exp.badge}
+                      </span>
+                    </div>
+
+                    {/* Highlight */}
+                    <div className="relative mt-6 rounded-xl border border-yellow-400/10 bg-yellow-400/[0.045] p-4">
+                      <div className="flex items-start gap-3">
+                        <Sparkles
+                          size={16}
+                          className="mt-0.5 shrink-0 text-yellow-400"
+                        />
+                        <p className="text-sm leading-6 text-slate-300">
+                          {exp.highlight}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Contributions */}
+                    <div className="relative mt-6">
+                      <div className="mb-4 flex items-center gap-2">
+                        <CheckCircle2
+                          size={15}
+                          className="text-yellow-400"
+                        />
+                        <h5 className="text-[11px] font-bold uppercase tracking-[0.18em] text-slate-400">
+                          Key Contributions
+                        </h5>
+                      </div>
+
+                      <ul className="space-y-3">
+                        {exp.points.map((point, i) => (
+                          <li
+                            key={i}
+                            className="flex items-start gap-3 text-sm leading-6 text-slate-400"
+                          >
+                            <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-yellow-400/80" />
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    {/* Index */}
+                    <div className="mt-6 flex justify-end border-t border-white/[0.06] pt-4">
+                      <span className="text-[10px] font-semibold tracking-[0.2em] text-slate-600">
+                        EXPERIENCE / {String(index + 1).padStart(2, "0")}
+                      </span>
+                    </div>
+                  </div>
+                </motion.article>
+              ))}
+            </motion.div>
+          </div>
+        </div>
+
+        {/* ================================= */}
+        {/* ORGANIZATIONAL EXPERIENCE */}
+        {/* ================================= */}
+
+        <div className="relative">
+
+          {/* Section Heading */}
+          <motion.div
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="mb-9"
+          >
+            <div className="mb-5 flex items-center gap-3">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-violet-400/20 bg-violet-400/10 text-violet-300">
+                <Users size={20} />
+              </div>
+
+              <div>
+                <h3 className="text-xl font-bold text-white">
+                  Organizational Experience
+                </h3>
+                <p className="mt-1 text-xs text-slate-500">
+                  Leadership, teamwork, and campus involvement
+                </p>
+              </div>
+            </div>
+
+            <p className="max-w-2xl text-sm leading-7 text-slate-400">
+              Beyond technical experience, I actively participated in
+              student organizations and committees, developing my
+              leadership, communication, event management, and
+              collaboration skills.
+            </p>
+          </motion.div>
+
+          {/* Organizational Cards */}
+          <motion.div
+            variants={stagger}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.05 }}
+            className="grid gap-5 md:grid-cols-2 xl:grid-cols-3"
+          >
+            {organizationalExperiences.map((org, index) => {
+              const isViolet = org.color === "violet";
+
+              const accent = isViolet
+                ? {
+                    border: "group-hover:border-violet-400/40",
+                    line: "from-violet-400 to-blue-400",
+                    icon: "bg-violet-400/10 text-violet-300 border-violet-400/20",
+                    badge: "border-violet-400/20 bg-violet-400/10 text-violet-300",
+                    dot: "bg-violet-400",
+                    glow: "bg-violet-400/[0.05]",
+                  }
+                : {
+                    border: "group-hover:border-amber-400/40",
+                    line: "from-amber-400 to-pink-400",
+                    icon: "bg-amber-400/10 text-amber-300 border-amber-400/20",
+                    badge: "border-amber-400/20 bg-amber-400/10 text-amber-300",
+                    dot: "bg-amber-400",
+                    glow: "bg-amber-400/[0.05]",
+                  };
+
+              return (
+                <motion.article
+                  key={org.title}
+                  variants={fadeUp}
+                  transition={{ duration: 0.5 }}
+                  className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#111a2b]/80 shadow-lg shadow-black/10 transition-all duration-500 hover:-translate-y-1.5 ${accent.border}`}
+                >
+                  {/* Gradient Top Border */}
+                  <div
+                    className={`h-1 w-full bg-gradient-to-r ${accent.line}`}
+                  />
+
+                  {/* Decorative Glow */}
+                  <div
+                    className={`pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full ${accent.glow} blur-3xl transition-all duration-500 group-hover:scale-150`}
+                  />
+
+                  <div className="relative flex flex-1 flex-col p-5">
+
+                    {/* Card Header */}
+                    <div className="mb-5 flex items-start justify-between gap-3">
+                      <div className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border ${accent.icon}`}>
+                        {isViolet ? (
+                          <Award size={19} />
+                        ) : (
+                          <ClipboardList size={19} />
+                        )}
+                      </div>
+
+                      <span
+                        className={`rounded-full border px-3 py-1.5 text-[10px] font-semibold ${accent.badge}`}
+                      >
+                        {org.tag}
+                      </span>
+                    </div>
+
+                    {/* Title */}
+                    <h4 className="text-base font-bold leading-snug text-white transition-colors group-hover:text-yellow-400">
+                      {org.title}
+                    </h4>
+
+                    <p className="mt-2 text-xs font-semibold text-slate-400">
+                      {org.organization}
+                    </p>
+
+                    {/* Date and Location */}
+                    <div className="mt-4 space-y-2 text-[11px] text-slate-500">
+                      <div className="flex items-center gap-2">
+                        <CalendarDays size={13} className="shrink-0" />
+                        {org.period}
+                      </div>
+
+                      <div className="flex items-center gap-2">
+                        <MapPin size={13} className="shrink-0" />
+                        {org.location}
+                      </div>
+                    </div>
+
+                    {/* Focus */}
+                    <div className="mt-5 rounded-xl border border-white/[0.06] bg-white/[0.025] p-3.5">
+                      <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">
+                        Role Overview
+                      </p>
+                      <p className="text-xs leading-6 text-slate-400">
+                        {org.focus}
+                      </p>
+                    </div>
+
+                    {/* Contributions */}
+                    <div className="mt-5 flex-1">
+                      <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">
+                        Key Contributions
+                      </p>
+
+                      <ul className="space-y-3">
+                        {org.points.map((point, i) => (
+                          <li
+                            key={i}
+                            className="flex items-start gap-2.5 text-xs leading-6 text-slate-400"
+                          >
+                            <span
+                              className={`mt-[8px] h-1.5 w-1.5 shrink-0 rounded-full ${accent.dot}`}
+                            />
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    {/* Card Footer */}
+                    <div className="mt-6 flex items-center justify-between border-t border-white/[0.06] pt-4">
+                      <span className="text-[10px] font-semibold tracking-widest text-slate-600">
+                        ROLE / {String(index + 1).padStart(2, "0")}
+                      </span>
+
+                      <ArrowUpRight
+                        size={16}
+                        className="text-slate-600 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-yellow-400"
+                      />
+                    </div>
+                  </div>
+                </motion.article>
+              );
+            })}
+          </motion.div>
+        </div>
+
+        {/* ================================= */}
+        {/* BOTTOM MESSAGE */}
+        {/* ================================= */}
+
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="mt-20"
+        >
+          <div className="relative overflow-hidden rounded-2xl border border-yellow-400/15 bg-gradient-to-r from-yellow-400/[0.08] via-white/[0.025] to-blue-400/[0.06] px-6 py-9 text-center md:px-12">
+            <div className="pointer-events-none absolute left-1/2 top-0 h-32 w-72 -translate-x-1/2 rounded-full bg-yellow-400/[0.08] blur-3xl" />
+
+            <div className="relative">
+              <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full border border-yellow-400/20 bg-yellow-400/10 text-yellow-400">
+                <GraduationCap size={23} />
+              </div>
+
+              <h3 className="text-xl font-bold text-white md:text-2xl">
+                Always Learning, Always Growing.
+              </h3>
+
+              <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-slate-400">
+                Every experience has been an opportunity to learn,
+                contribute, and grow. I look forward to taking on new
+                challenges and creating meaningful impact.
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
       </div>
     </section>
   );

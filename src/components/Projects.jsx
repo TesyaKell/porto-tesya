@@ -1,5 +1,15 @@
+
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import {
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
+  ExternalLink,
+  Layers3,
+  Code2,
+  Image as ImageIcon,
+} from "lucide-react";
 
 const projects = [
   {
@@ -43,7 +53,28 @@ const projects = [
       "/projects/reusemart6.png",
       "/projects/reusemart7.png",
     ],
+    links: [
+      "https://reusemart-atma.vercel.app/"
+    ],
   },
+
+  {
+    title: "Desain UI/UX MentalKu App",
+    category: "UI/UX Design",
+    description:
+      "A UI/UX design project for a mental health self-care application, created in Figma to help users manage and improve their mental well-being independently.",
+    stack: ["Figma"],
+    badges: ["UI/UX Designer"],
+    images: [
+      "/projects/mentalku1.png",
+      "/projects/mentalku2.png",
+      "/projects/mentalku3.png",
+    ],
+    links: [
+      "https://www.figma.com/proto/9LM3YULLVpEOyVFV2kLQOQ/Mental-Health-App--Community-?node-id=632-1358&starting-point-node-id=1%3A2&t=1ea0MJaxN7gb2J6v-1"
+    ],
+  },
+
   {
     title: "Automation Testing – Magento E-Commerce Checkout Flow",
     category: "Automation Testing",
@@ -56,6 +87,7 @@ const projects = [
       "/projects/carbon1.png",
     ],
   },
+  
   {
     title: "E-Commerce Website Automation Testing Using Selenium",
     category: "Automation Testing",
@@ -67,20 +99,6 @@ const projects = [
       "/projects/sel1.png",
       "/projects/sel2.png",
       "/projects/sel3.png",
-    ],
-  },
-  
-  {
-    title: "Desain UI/UX MentalKu App",
-    category: "UI/UX Design",
-    description:
-      "A UI/UX design project for a mental health self-care application, created in Figma to help users manage and improve their mental well-being independently.",
-    stack: ["Figma"],
-    badges: ["UI/UX Designer"],
-    images: [
-      "/projects/mentalku1.png",
-      "/projects/mentalku2.png",
-      "/projects/mentalku3.png",
     ],
   },
 
@@ -96,6 +114,9 @@ const projects = [
       "/projects/math2.png",
       "/projects/math3.png",
       "/projects/math4.png",
+    ],
+    links: [
+      "https://perhitungan-logika.vercel.app/"
     ],
   },
 
@@ -126,89 +147,107 @@ const projects = [
       "/projects/apotek3.png",
       "/projects/apotek6.png",
     ],
+    links: [
+      "https://apotek-atma.vercel.app/login"
+    ],
   },
 ];
-
 
 const categories = ["All", ...new Set(projects.map((p) => p.category))];
 
 export default function Projects() {
-  const [activeImageIndex, setActiveImageIndex] = useState(() =>
-    Object.fromEntries(projects.map((project) => [project.title, 0]))
+  const [activeImageIndex, setActiveImageIndex] = useState(
+    Object.fromEntries(projects.map((p) => [p.title, 0]))
   );
+
   const [activeCategory, setActiveCategory] = useState("All");
-
-  const handleNext = (projectTitle) => {
-    setActiveImageIndex((prev) => {
-      const project = projects.find((p) => p.title === projectTitle);
-      const total = project.images.length;
-      const current = prev[projectTitle] ?? 0;
-
-      return {
-        ...prev,
-        [projectTitle]: (current + 1) % total,
-      };
-    });
-  };
-
-  const handlePrev = (projectTitle) => {
-    setActiveImageIndex((prev) => {
-      const project = projects.find((p) => p.title === projectTitle);
-      const total = project.images.length;
-      const current = prev[projectTitle] ?? 0;
-
-      return {
-        ...prev,
-        [projectTitle]: (current - 1 + total) % total,
-      };
-    });
-  };
 
   const filteredProjects =
     activeCategory === "All"
       ? projects
       : projects.filter((p) => p.category === activeCategory);
 
+  const changeImage = (title, direction) => {
+    const project = projects.find((p) => p.title === title);
+
+    setActiveImageIndex((prev) => ({
+      ...prev,
+      [title]:
+        ((prev[title] ?? 0) + direction + project.images.length) %
+        project.images.length,
+    }));
+  };
+
   return (
     <section
       id="projects"
-      className="relative overflow-hidden bg-slate-900 py-20 text-slate-100"
+      className="relative overflow-hidden bg-[#080d19] py-24 text-white"
     >
-      <div className="pointer-events-none absolute inset-x-0 -top-40 h-72 bg-gradient-to-b from-primary/20 via-transparent to-transparent blur-3xl" />
-      <div className="pointer-events-none absolute -left-40 top-40 h-80 w-80 rounded-full bg-sky-500/10 blur-3xl" />
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-indigo-500/10 blur-3xl" />
+      {/* Background decoration */}
+      <div className="pointer-events-none absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-yellow-400/10 blur-[130px]" />
+      <div className="pointer-events-none absolute left-0 top-1/3 h-80 w-80 rounded-full bg-blue-500/10 blur-[120px]" />
+      <div className="pointer-events-none absolute bottom-0 right-0 h-96 w-96 rounded-full bg-indigo-500/10 blur-[130px]" />
 
-      <div className="relative mx-auto max-w-6xl px-6">
+      <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
+
+        {/* Section Header */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mb-10"
+          transition={{ duration: 0.7 }}
+          className="mb-12 text-center"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-yellow-400">
-            Selected Projects
-          </p>
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-yellow-400/20 bg-yellow-400/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-yellow-400">
+            <Layers3 size={14} />
+            My Portfolio
+          </div>
 
-          <h2 className="mt-2 text-3xl font-bold text-white">
-            Projects
+          <h2 className="text-4xl font-bold tracking-tight md:text-5xl">
+            Featured{" "}
+            <span className="text-yellow-400">Projects.</span>
           </h2>
 
-          <p className="mt-2 max-w-xl text-sm text-slate-300">
-            A snapshot of web and mobile interfaces I&apos;ve helped design,
-            prototype, and build with focus on usability and business needs.
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-400 md:text-base">
+            A collection of projects showcasing my experience in
+            developing web and mobile applications, designing
+            intuitive interfaces, and implementing software solutions.
           </p>
+
+          <div className="mx-auto mt-8 flex items-center justify-center gap-8">
+            <div>
+              <p className="text-2xl font-bold text-yellow-400">
+                {projects.length}+
+              </p>
+              <p className="mt-1 text-xs text-slate-500">Projects</p>
+            </div>
+            <div className="h-9 w-px bg-slate-700" />
+            <div>
+              <p className="text-2xl font-bold text-yellow-400">
+                {new Set(projects.flatMap(p => p.stack)).size}+
+              </p>
+              <p className="mt-1 text-xs text-slate-500">Technologies</p>
+            </div>
+            <div className="h-9 w-px bg-slate-700" />
+            <div>
+              <p className="text-2xl font-bold text-yellow-400">
+                {categories.length - 1}
+              </p>
+              <p className="mt-1 text-xs text-slate-500">Categories</p>
+            </div>
+          </div>
         </motion.div>
 
-        <div className="mb-10 flex flex-wrap gap-2 text-xs">
+        {/* Category Filter */}
+        <div className="mb-10 flex flex-wrap justify-center gap-2">
           {categories.map((category) => (
             <button
               key={category}
               onClick={() => setActiveCategory(category)}
-              className={`rounded-full border px-3 py-1 transition ${
+              className={`rounded-full border px-5 py-2.5 text-xs font-medium transition-all duration-300 ${
                 activeCategory === category
-                  ? "border-primary bg-primary text-white"
-                  : "border-slate-700 bg-slate-800 text-slate-300 hover:bg-slate-700"
+                  ? "border-yellow-400 bg-yellow-400 text-slate-950 shadow-lg shadow-yellow-400/20"
+                  : "border-slate-700/80 bg-slate-900/70 text-slate-400 hover:border-yellow-400/50 hover:text-yellow-400"
               }`}
             >
               {category}
@@ -216,88 +255,192 @@ export default function Projects() {
           ))}
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2">
-          {filteredProjects.map((project, index) => {
-            const currentIndex = activeImageIndex[project.title] ?? 0;
+        {/* Projects Grid */}
+        <motion.div
+          layout
+          className="grid gap-7 md:grid-cols-2"
+        >
+          <AnimatePresence mode="popLayout">
+            {filteredProjects.map((project, index) => {
+              const currentIndex =
+                activeImageIndex[project.title] ?? 0;
 
-            return (
-              <motion.article
-                key={project.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.08 }}
-                className="group rounded-2xl border border-slate-700 bg-slate-800/70 backdrop-blur p-6 transition hover:-translate-y-1 hover:border-primary"
-              >
-                <div className="relative aspect-video overflow-hidden rounded-xl">
-                  <AnimatePresence mode="wait">
-                    <motion.img
-                      key={project.images[currentIndex]}
-                      src={project.images[currentIndex]}
-                      className="h-full w-full object-cover"
-                      initial={{ opacity: 0, x: 20 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      exit={{ opacity: 0, x: -20 }}
-                    />
-                  </AnimatePresence>
+              return (
+                <motion.article
+                  layout
+                  key={project.title}
+                  initial={{ opacity: 0, y: 25 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={{
+                    duration: 0.4,
+                    delay: index * 0.04,
+                  }}
+                  className="group overflow-hidden rounded-2xl border border-white/[0.08] bg-[#111a2b]/80 shadow-xl shadow-black/20 transition-all duration-500 hover:-translate-y-1 hover:border-yellow-400/30 hover:shadow-yellow-400/5"
+                >
+                  {/* Image Showcase */}
+                  <div className="relative overflow-hidden bg-slate-900 p-3">
+                    <div className="relative aspect-video overflow-hidden rounded-xl bg-slate-800">
 
-                  <button
-                    onClick={() => handlePrev(project.title)}
-                    className="cursor-pointer absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-black/50 px-2"
-                  >
-                    ‹
-                  </button>
+                      <AnimatePresence mode="wait">
+                        <motion.img
+                          key={project.images[currentIndex]}
+                          src={project.images[currentIndex]}
+                          alt={`${project.title} preview`}
+                          className="h-full w-full object-cover"
+                          initial={{ opacity: 0, scale: 1.04 }}
+                          animate={{ opacity: 1, scale: 1 }}
+                          exit={{ opacity: 0, scale: 0.98 }}
+                          transition={{ duration: 0.35 }}
+                        />
+                      </AnimatePresence>
 
-                  <button
-                    onClick={() => handleNext(project.title)}
-                    className="cursor-pointer absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-black/50 px-2"
+                      {/* Image overlay */}
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
 
-                  >
-                    ›
-                  </button>
-                </div>
+                      {/* Category label */}
+                      <div className="absolute left-4 top-4 rounded-full border border-white/10 bg-black/50 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-md">
+                        {project.category}
+                      </div>
 
-                <div className="mt-4">
-                  <h3 className="text-lg font-semibold text-white">
-                    {project.title}
-                  </h3>
+                      {/* Image counter */}
+                      <div className="absolute bottom-4 right-4 flex items-center gap-1.5 rounded-full border border-white/10 bg-black/60 px-3 py-1.5 text-xs text-white backdrop-blur-md">
+                        <ImageIcon size={12} />
+                        {currentIndex + 1} / {project.images.length}
+                      </div>
 
-                  <div className="mt-1 flex flex-wrap gap-2 text-[11px]">
-                    <span className="rounded-full border border-slate-700 bg-slate-800 px-2 py-0.5 uppercase tracking-wide text-[10px] text-slate-300">
-                      {project.category}
-                    </span>
+                      {/* Navigation */}
+                      {project.images.length > 1 && (
+                        <>
+                          <button
+                            aria-label="Previous image"
+                            onClick={() =>
+                              changeImage(project.title, -1)
+                            }
+                            className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-black/50 text-white backdrop-blur-md transition hover:border-yellow-400 hover:bg-yellow-400 hover:text-black"
+                          >
+                            <ChevronLeft size={19} />
+                          </button>
 
-                    {project.badges?.map((badge) => (
-                      <span
-                        key={badge}
-                        className="rounded-full border border-primary/40 bg-primary/10 px-2 py-0.5 text-[10px] font-medium text-primary"
-                      >
-                        {badge}
-                      </span>
-                    ))}
+                          <button
+                            aria-label="Next image"
+                            onClick={() =>
+                              changeImage(project.title, 1)
+                            }
+                            className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-black/50 text-white backdrop-blur-md transition hover:border-yellow-400 hover:bg-yellow-400 hover:text-black"
+                          >
+                            <ChevronRight size={19} />
+                          </button>
+                        </>
+                      )}
+                    </div>
+
+                    {/* Image indicators */}
+                    <div className="mt-3 flex justify-center gap-1.5">
+                      {project.images.map((_, i) => (
+                        <button
+                          key={i}
+                          aria-label={`Show image ${i + 1}`}
+                          onClick={() =>
+                            setActiveImageIndex((prev) => ({
+                              ...prev,
+                              [project.title]: i,
+                            }))
+                          }
+                          className={`h-1 rounded-full transition-all duration-300 ${
+                            currentIndex === i
+                              ? "w-7 bg-yellow-400"
+                              : "w-2 bg-slate-600 hover:bg-slate-400"
+                          }`}
+                        />
+                      ))}
+                    </div>
                   </div>
 
-                  <p className="mt-2 text-sm text-slate-300">
-                    {project.description}
-                  </p>
+                  {/* Project Information */}
+                  <div className="p-6 pt-4">
 
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {project.stack.map((tech) => (
-                      <span
-                        key={tech}
-                        className="rounded-full bg-slate-700 px-3 py-1 text-xs"
-                      >
-                        {tech}
+                    {/* Role badges */}
+                    <div className="mb-3 flex flex-wrap gap-2">
+                      {project.badges?.map((badge) => (
+                        <span
+                          key={badge}
+                          className="rounded-md border border-yellow-400/15 bg-yellow-400/[0.06] px-2.5 py-1 text-[10px] font-medium text-yellow-400"
+                        >
+                          {badge}
+                        </span>
+                      ))}
+                    </div>
+
+                    <h3 className="text-xl font-bold leading-snug text-white transition-colors group-hover:text-yellow-400">
+                      {project.title}
+                    </h3>
+
+                    <p className="mt-3 min-h-[72px] text-sm leading-6 text-slate-400">
+                      {project.description}
+                    </p>
+
+                    {/* Tech Stack */}
+                    <div className="mt-5">
+                      <div className="mb-2 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-widest text-slate-500">
+                        <Code2 size={13} />
+                        Technologies
+                      </div>
+
+                      <div className="flex flex-wrap gap-2">
+                        {project.stack.map((tech) => (
+                          <span
+                            key={tech}
+                            className="rounded-lg border border-slate-700/70 bg-slate-800/70 px-3 py-1.5 text-[11px] text-slate-300 transition hover:border-yellow-400/30 hover:text-yellow-400"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* Footer */}
+                    <div className="mt-6 flex items-center justify-between border-t border-slate-700/60 pt-5">
+                      <span className="text-xs text-slate-500">
+                        Project {String(projects.indexOf(project) + 1).padStart(2, "0")}
                       </span>
-                    ))}
+
+                      {project.links?.length > 0 ? (
+                        <div className="flex flex-wrap gap-2">
+                          {project.links.map((url, i) => (
+                            <a
+                              key={i}
+                              href={url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-2 rounded-full bg-yellow-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-yellow-300 hover:shadow-lg hover:shadow-yellow-400/20"
+                            >
+                              Visit Project
+                              <ArrowUpRight size={15} />
+                            </a>
+                          ))}
+                        </div>
+                      ) : (
+                        <span className="text-xs italic text-slate-500">
+                          Coming soon
+                        </span>
+                      )}
+                    </div>
                   </div>
-                </div>
-              </motion.article>
-            );
-          })}
+                </motion.article>
+              );
+            })}
+          </AnimatePresence>
+        </motion.div>
+
+        {/* Bottom decoration */}
+        <div className="mt-16 flex items-center justify-center gap-3 text-xs text-slate-600">
+          <div className="h-px w-12 bg-slate-700" />
+          Designed & Developed with Passion
+          <div className="h-px w-12 bg-slate-700" />
         </div>
+
       </div>
     </section>
   );
 }
-
-

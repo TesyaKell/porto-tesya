@@ -39,9 +39,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.12 }}
             className="max-w-xl text-base text-slate-200/90 md:text-lg"
           >
-            Software Developer & Informatics Student at Atma Jaya Yogyakarta University 
-            passionate about developing end-to-end software solutions, from system analysis and business process design to 
-            building responsive applications and intuitive user experiences using Laravel, React, and modern technologies.
+            Passionate about ensuring software quality and developing reliable, user-focused applications. Experienced in manual testing, including functional, regression, and UI testing, as well as identifying, documenting, and verifying software defects. Also skilled in software development, system analysis, and building responsive applications using Laravel, React, and modern technologies.
           </motion.p>
 
           <motion.div
@@ -72,10 +70,10 @@ export default function Hero() {
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1">
               <span className="h-2 w-2 rounded-full bg-emerald-400" />
-              Focused on software development, system analysis, and UI/UX design
+              Focused on Quality Assurance and Software Development
             </span>
             <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1">
-              ✨ Laravel · React · Tailwind · Bootstrap 
+              ✨ Laravel · React · Tailwind CSS · Bootstrap · Manual Testing · Test Case Design · Redmine
             </span>
           </motion.div>
 
@@ -185,26 +183,26 @@ export default function Hero() {
                   <span className="font-medium">Portfolio Snapshot</span>
                 </span>
                 <span className="rounded-full bg-slate-800/80 px-3 py-1 text-[11px] uppercase tracking-[0.18em] text-slate-400">
-                  Fullstack Developer
+                  QA, Fullstack
                 </span>
               </div>
 
               <div className="space-y-3 text-left text-sm text-slate-200/90">
                 <p>
-                  Passionate about turning business requirements into well-designed and impactful software solutions.
+                  Passionate about ensuring software quality through systematic testing, identifying defects, and validating functionality while developing reliable and user-focused software solutions.
                 </p>
                 <div className="grid grid-cols-3 gap-2 text-[11px]">
                   <div className="rounded-2xl bg-slate-900/80 px-3 py-2">
                     <p className="text-slate-400">Main Stack</p>
-                    <p className="font-semibold">Laravel · React · Tailwind</p>
+                    <p className="font-semibold">Manual Testing · Laravel · React</p>
                   </div>
                   <div className="rounded-2xl bg-slate-900/80 px-3 py-2">
                     <p className="text-slate-400">Experience</p>
-                    <p className="font-semibold">IT System Support · OOP</p>
+                    <p className="font-semibold">IT Govtech · IT System Support · OOP</p>
                   </div>
                   <div className="rounded-2xl bg-slate-900/80 px-3 py-2">
                     <p className="text-slate-400">Focus</p>
-                    <p className="font-semibold">Development · Analysis · UI/UX</p>
+                    <p className="font-semibold">QA · Development</p>
                   </div>
                 </div>
               </div>
