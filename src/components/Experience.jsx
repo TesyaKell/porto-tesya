@@ -20,6 +20,21 @@ import {
 
 const experiences = [
   {
+    title: "IT Digital & Operation (Govtech)",
+    company: "Maganghub at Bank Negara Indonesia (BNI)",
+    image: "/bni.png",
+    period: "September 2026 – Now",
+    location: "Jakarta, Indonesia",
+    highlight:
+      "Ensuring software quality through systematic testing, requirement validation, and continuous improvement.",
+    badge: "Recent Role",
+    points: [
+      "Collaborate with business and technical teams to analyze requirements and define test scenarios.",
+      "Perform functional testing, identify bugs, and conduct troubleshooting to ensure system reliability.",
+      "Validate application functionality, document testing results, and support continuous improvements to deliver high-quality software.",
+    ],
+  },
+  {
     title: "IT System Support Plantation",
     company: "Internship at Great Giant Foods (GGF)",
     image: "/ggf.png",
